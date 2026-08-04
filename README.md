@@ -1,7 +1,7 @@
 
 # Sistema de disparo em python 
 
-Este repositório contém a solução do desafio técnico para a vaga de Estágio em Desenvolvimento Python na b2bflow. O sistema é um script de automação que consome dados de um banco no Supabase e realiza disparos de mensagens no WhatsApp através da Z-API.
+Este repositório contém a solução do desafio técnico. O sistema é um script de automação que consome dados de um banco no Supabase e realiza disparos de mensagens no WhatsApp através da Z-API.
 
 ## Tecnologias Utilizadas
 - **Python 3.x**
